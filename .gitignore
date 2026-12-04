@@ -1,0 +1,7 @@
+node_modules/
+data/
+*.log
+overlay/bin/
+overlay/obj/
+overlay/dist/
+.claude/settings.local.json

@@ -1,0 +1,14 @@
+{
+  "name": "tavern-odds",
+  "version": "1.0.0",
+  "description": "Local Hearthstone Battlegrounds companion: hero, trinket, comp and minion odds, live pick advice from Power.log, and your own game history.",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node src/server.js",
+    "sync": "node src/sync.js",
+    "test": "node --test",
+    "verify-logs": "node scripts/verify-logs.js"
+  }
+}

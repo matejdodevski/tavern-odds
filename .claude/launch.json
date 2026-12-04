@@ -1,0 +1,23 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "tavern-odds",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["src/server.js"],
+      "port": 4873
+    },
+    {
+      "name": "tavern-odds-replay",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["src/server.js", "--port=4874", "--replay=C:/Program Files (x86)/Hearthstone/Logs/Hearthstone_2026_11_16_20_37_26/Power.log", "--speed=40", "--game=1", "--hold=30000"],
+      "port": 4874
+    },
+    {
+      "name": "tavern-odds-replay-timewarp",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["src/server.js", "--port=4875", "--replay=C:/Program Files (x86)/Hearthstone/Logs/Hearthstone_2026_12_03_17_37_18/Power.log", "--speed=40", "--game=1", "--hold=20000"],
+      "port": 4875
+    }
+  ]
+}
